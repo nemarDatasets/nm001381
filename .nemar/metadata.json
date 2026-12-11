@@ -1,0 +1,109 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Revers, Hans": {
+      "orcid": "0000-0001-7239-6954",
+      "affiliations": [
+        {
+          "name": "Tilburg University",
+          "identifier": "https://ror.org/Tilburg%20University",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Stekelenburg, Jeroen J.": {
+      "orcid": "0000-0002-6969-8350",
+      "affiliations": [
+        {
+          "name": "Tilburg University",
+          "identifier": "https://ror.org/Tilburg%20University",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Vroomen, Jean": {
+      "orcid": "0000-0001-5923-5988",
+      "affiliations": [
+        {
+          "name": "Tilburg University",
+          "identifier": "https://ror.org/Tilburg%20University",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Van Deun, Katrijn": {},
+    "Bastiaansen, Marcel": {
+      "orcid": "0000-0003-2865-7859",
+      "affiliations": [
+        {
+          "name": "Breda University of Applied Sciences",
+          "identifier": "https://ror.org/Breda%20University%20of%20Applied%20Sciences",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.34894/TCRZEM",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1111/psyp.70030",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001381",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001381",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Raw EEG of 237 Participants During Passive Viewing of Affective IAPS Images",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "63.64 GB (240 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "Raw BioSemi ActiveTwo EEG recordings from 237 participants (239 recordings) collected at Tilburg University during passive viewing of 150 International Affective Picture System (IAPS) images. The images span positive, neutral, and negative valence categories crossed with high and low arousal. The dataset supports investigation of affective salience and valence in long-latency event-related potentials.",
+  "methods_description": "EEG was recorded at 512 Hz with a BioSemi ActiveTwo system using 32 scalp electrodes in the 10-20 layout, 2 mastoid references, 4 EOG channels, 2 ECG channels, and a digital Status trigger channel. Participants passively viewed IAPS images, and stimulus events were extracted from the Status triggers. BDF headers were scrubbed of identifying information.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Event-related potentials"
+    },
+    {
+      "term": "IAPS"
+    },
+    {
+      "term": "affective picture viewing"
+    },
+    {
+      "term": "emotional valence"
+    },
+    {
+      "term": "arousal"
+    }
+  ],
+  "source_hash": "a2652e20d2b3270e10c9b248d3a992b030bc4de652970c09ce166a2bb8559c15"
+}
