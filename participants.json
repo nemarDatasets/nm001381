@@ -1,0 +1,23 @@
+{
+  "age": {
+    "Description": "Participant age as recorded in All_data.csv",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Participant biological sex / gender",
+    "Levels": {
+      "F": "female",
+      "M": "male"
+    }
+  },
+  "handedness": {
+    "Description": "Participant self-reported handedness",
+    "Levels": {
+      "R": "right",
+      "L": "left"
+    }
+  },
+  "experiment_language": {
+    "Description": "Instruction language version completed by the participant (dutch or english)"
+  }
+}
