@@ -1,0 +1,42 @@
+name	type	units	sampling_frequency	description	status
+M1	EEG	uV	512	Mastoid reference electrode (M1)	good
+M2	EEG	uV	512	Mastoid reference electrode (M2)	good
+EOGu	EOG	uV	512	Electrooculogram channel (EOGu)	good
+EOGd	EOG	uV	512	Electrooculogram channel (EOGd)	good
+EOGl	EOG	uV	512	Electrooculogram channel (EOGl)	good
+EOGr	EOG	uV	512	Electrooculogram channel (EOGr)	good
+ECGa	ECG	uV	512	Electrocardiogram channel (ECGa)	good
+ECGb	ECG	uV	512	Electrocardiogram channel (ECGb)	good
+Fp1	EEG	uV	512	Scalp EEG channel (Fp1, BioSemi 32-channel 10-20 cap)	good
+AF3	EEG	uV	512	Scalp EEG channel (AF3, BioSemi 32-channel 10-20 cap)	good
+F7	EEG	uV	512	Scalp EEG channel (F7, BioSemi 32-channel 10-20 cap)	good
+F3	EEG	uV	512	Scalp EEG channel (F3, BioSemi 32-channel 10-20 cap)	good
+FC1	EEG	uV	512	Scalp EEG channel (FC1, BioSemi 32-channel 10-20 cap)	good
+FC5	EEG	uV	512	Scalp EEG channel (FC5, BioSemi 32-channel 10-20 cap)	good
+T7	EEG	uV	512	Scalp EEG channel (T7, BioSemi 32-channel 10-20 cap)	good
+C3	EEG	uV	512	Scalp EEG channel (C3, BioSemi 32-channel 10-20 cap)	good
+CP1	EEG	uV	512	Scalp EEG channel (CP1, BioSemi 32-channel 10-20 cap)	good
+CP5	EEG	uV	512	Scalp EEG channel (CP5, BioSemi 32-channel 10-20 cap)	good
+P7	EEG	uV	512	Scalp EEG channel (P7, BioSemi 32-channel 10-20 cap)	good
+P3	EEG	uV	512	Scalp EEG channel (P3, BioSemi 32-channel 10-20 cap)	good
+Pz	EEG	uV	512	Scalp EEG channel (Pz, BioSemi 32-channel 10-20 cap)	good
+PO3	EEG	uV	512	Scalp EEG channel (PO3, BioSemi 32-channel 10-20 cap)	good
+O1	EEG	uV	512	Scalp EEG channel (O1, BioSemi 32-channel 10-20 cap)	good
+Oz	EEG	uV	512	Scalp EEG channel (Oz, BioSemi 32-channel 10-20 cap)	good
+O2	EEG	uV	512	Scalp EEG channel (O2, BioSemi 32-channel 10-20 cap)	good
+PO4	EEG	uV	512	Scalp EEG channel (PO4, BioSemi 32-channel 10-20 cap)	good
+P4	EEG	uV	512	Scalp EEG channel (P4, BioSemi 32-channel 10-20 cap)	good
+P8	EEG	uV	512	Scalp EEG channel (P8, BioSemi 32-channel 10-20 cap)	good
+CP6	EEG	uV	512	Scalp EEG channel (CP6, BioSemi 32-channel 10-20 cap)	good
+CP2	EEG	uV	512	Scalp EEG channel (CP2, BioSemi 32-channel 10-20 cap)	good
+C4	EEG	uV	512	Scalp EEG channel (C4, BioSemi 32-channel 10-20 cap)	good
+T8	EEG	uV	512	Scalp EEG channel (T8, BioSemi 32-channel 10-20 cap)	good
+FC6	EEG	uV	512	Scalp EEG channel (FC6, BioSemi 32-channel 10-20 cap)	good
+FC2	EEG	uV	512	Scalp EEG channel (FC2, BioSemi 32-channel 10-20 cap)	good
+F4	EEG	uV	512	Scalp EEG channel (F4, BioSemi 32-channel 10-20 cap)	good
+F8	EEG	uV	512	Scalp EEG channel (F8, BioSemi 32-channel 10-20 cap)	good
+AF4	EEG	uV	512	Scalp EEG channel (AF4, BioSemi 32-channel 10-20 cap)	good
+Fp2	EEG	uV	512	Scalp EEG channel (Fp2, BioSemi 32-channel 10-20 cap)	good
+Fz	EEG	uV	512	Scalp EEG channel (Fz, BioSemi 32-channel 10-20 cap)	good
+Cz	EEG	uV	512	Scalp EEG channel (Cz, BioSemi 32-channel 10-20 cap)	good
+Status	TRIG	n/a	512	BioSemi ActiveTwo digital trigger / status channel	good

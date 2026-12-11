@@ -1,0 +1,30 @@
+{
+  "Name": "Raw EEG of 237 Participants During Passive Viewing of Affective IAPS Images",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-NC-4.0",
+  "Authors": [
+    "Revers, Hans",
+    "Stekelenburg, Jeroen J.",
+    "Vroomen, Jean",
+    "Van Deun, Katrijn",
+    "Bastiaansen, Marcel"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1111/psyp.70030",
+    "https://dataverse.nl/dataset.xhtml?persistentId=doi:10.34894/TCRZEM&version=1.0",
+    "https://doi.org/10.34894/TCRZEM"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.34894/TCRZEM",
+      "URL": "https://dataverse.nl/dataset.xhtml?persistentId=doi:10.34894/TCRZEM&version=1.0",
+      "Version": "1.0"
+    }
+  ],
+  "EthicsApprovals": [
+    "All experimental procedures were approved by the Ethics Review Board of the School of Social and Behavioral Sciences of Tilburg University (EC-2016.48)."
+  ],
+  "HowToAcknowledge": "Please cite Revers, H., Stekelenburg, J. J., Vroomen, J., Van Deun, K., & Bastiaansen, M. (2025). Dissociating Affective Salience and Valence in (Very) Long-Latency ERPs to IAPS Images. Psychophysiology (https://doi.org/10.1111/psyp.70030) and the DataverseNL dataset release (https://doi.org/10.34894/TCRZEM, Version 1.0).",
+  "Version": "1.0.0"
+}

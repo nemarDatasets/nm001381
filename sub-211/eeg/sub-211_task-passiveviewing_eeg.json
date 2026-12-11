@@ -1,0 +1,20 @@
+{
+  "TaskName": "passiveviewing",
+  "TaskDescription": "Passive viewing of 150 affective IAPS images across positive, neutral, and negative valence categories",
+  "Manufacturer": "BioSemi",
+  "ManufacturersModelName": "ActiveTwo",
+  "InstitutionName": "Tilburg University",
+  "SamplingFrequency": 512.0,
+  "PowerLineFrequency": 50,
+  "EEGReference": "CMS/DRL (online Common Mode Sense / Driven Right Leg; M1 and M2 mastoids recorded)",
+  "EEGGround": "CMS/DRL",
+  "EEGPlacementScheme": "10-20",
+  "RecordingType": "continuous",
+  "RecordingDuration": 4123.0,
+  "SoftwareFilters": "n/a",
+  "EEGChannelCount": 34,
+  "EOGChannelCount": 4,
+  "ECGChannelCount": 2,
+  "MISCChannelCount": 0,
+  "TriggerChannelCount": 1
+}

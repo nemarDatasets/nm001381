@@ -1,0 +1,46 @@
+{
+  "onset": {
+    "Description": "Event onset relative to start of recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event marker impulse duration (0 for instantaneous BioSemi Status trigger transitions)",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Stimulus valence-by-arousal category documented in upstream Analysis/ERP_IAPS_valence_analysis.m, or raw trigger_<value> where not documented in the analysis script",
+    "Levels": {
+      "positive_low_arousal": "Positive valence, low arousal IAPS image onset (BioSemi Status code 41)",
+      "positive_high_arousal": "Positive valence, high arousal IAPS image onset (BioSemi Status code 42)",
+      "negative_low_arousal": "Negative valence, low arousal IAPS image onset (BioSemi Status code 51)",
+      "negative_high_arousal": "Negative valence, high arousal IAPS image onset (BioSemi Status code 52)",
+      "neutral_low_arousal": "Neutral valence, low arousal IAPS image onset (BioSemi Status code 61)",
+      "neutral_high_arousal": "Neutral valence, high arousal IAPS image onset (BioSemi Status code 62)",
+      "trigger_21": "not documented upstream",
+      "trigger_22": "not documented upstream",
+      "trigger_28": "not documented upstream",
+      "trigger_29": "not documented upstream",
+      "trigger_31": "not documented upstream",
+      "trigger_32": "not documented upstream",
+      "trigger_33": "not documented upstream",
+      "trigger_34": "not documented upstream",
+      "trigger_35": "not documented upstream",
+      "trigger_38": "not documented upstream",
+      "trigger_39": "not documented upstream",
+      "trigger_81": "not documented upstream",
+      "trigger_82": "not documented upstream",
+      "trigger_83": "not documented upstream",
+      "trigger_84": "not documented upstream",
+      "trigger_4": "not documented upstream",
+      "trigger_255": "not documented upstream",
+      "trigger_85": "not documented upstream",
+      "trigger_46": "not documented upstream"
+    }
+  },
+  "value": {
+    "Description": "Raw integer trigger code extracted from the low byte of the BioSemi ActiveTwo Status channel"
+  },
+  "sample": {
+    "Description": "Zero-based sample index of trigger transition at 512 Hz"
+  }
+}
