@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG data of 239 participants during passive viewing of IAPS images in clearly distinct valence categories (positive, neutral, negative) with MatLab scripts",
-  "description": "Documented subset: 239 of the 240 source BDF recordings across 237 participant labels; one additional source BDF is omitted. Raw BioSemi ActiveTwo EEG recordings from 237 participants (239 recordings) collected at Tilburg University during passive viewing of 150 International Affective Picture System (IAPS) images. The images span positive, neutral and negative valence categories crossed with high and low arousal. The dataset supports investigation of affective salience and valence effects in event-related potentials, including very long-latency components.",
-  "methods_description": "EEG was recorded at 512 Hz with a BioSemi ActiveTwo system using 32 scalp electrodes in the 10-20 layout, 2 mastoid references, 4 EOG channels, 2 ECG channels and a digital Status trigger channel. Participants passively viewed 150 IAPS images. Stimulus onset triggers were extracted from the Status channel into BIDS events files.",
+  "description": "Raw BioSemi ActiveTwo EEG recordings from 237 unique participants (239 recordings) at Tilburg University during passive viewing of 150 International Affective Picture System (IAPS) images. The images span positive, neutral and negative valence categories crossed with high and low arousal. The dataset supports study of affective salience and valence in long-latency ERPs and includes trigger events and participant demographics in BIDS format.",
+  "methods_description": "EEG was recorded at 512 Hz with a BioSemi ActiveTwo system using 32 scalp electrodes, 2 mastoid references, 4 EOG channels, 2 ECG channels and a digital Status trigger channel. Participants passively viewed 150 IAPS images, and stimulus onset codes were extracted from the Status channel into events files.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -54,19 +54,19 @@
       "term": "EEG"
     },
     {
-      "term": "Event-related potentials"
-    },
-    {
-      "term": "IAPS"
-    },
-    {
-      "term": "affective picture viewing"
+      "term": "International Affective Picture System"
     },
     {
       "term": "emotional valence"
     },
     {
       "term": "arousal"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "passive viewing"
     }
   ],
   "related_identifiers": [
@@ -104,7 +104,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "a2652e20d2b3270e10c9b248d3a992b030bc4de652970c09ce166a2bb8559c15"
+  "source_hash": "2c9de3f7e9f1f460efa4710248809e5253db1a17c071dfb7fa17d20e724a5da5"
 }
