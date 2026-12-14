@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Raw EEG of 237 Participants During Passive Viewing of Affective IAPS Images`.
+Automated signal quality and feasibility summary for `EEG data of 239 participants during passive viewing of IAPS images in clearly distinct valence categories (positive, neutral, negative) with MatLab scripts`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

@@ -1,8 +1,8 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Raw EEG of 237 Participants During Passive Viewing of Affective IAPS Images",
-  "description": "Raw BioSemi ActiveTwo EEG recordings from 237 participants (239 recordings) collected at Tilburg University during passive viewing of 150 International Affective Picture System (IAPS) images. The images span positive, neutral and negative valence categories crossed with high and low arousal. The dataset supports investigation of affective salience and valence effects in event-related potentials, including very long-latency components.",
+  "title": "EEG data of 239 participants during passive viewing of IAPS images in clearly distinct valence categories (positive, neutral, negative) with MatLab scripts",
+  "description": "Documented subset: 239 of the 240 source BDF recordings across 237 participant labels; one additional source BDF is omitted. Raw BioSemi ActiveTwo EEG recordings from 237 participants (239 recordings) collected at Tilburg University during passive viewing of 150 International Affective Picture System (IAPS) images. The images span positive, neutral and negative valence categories crossed with high and low arousal. The dataset supports investigation of affective salience and valence effects in event-related potentials, including very long-latency components.",
   "methods_description": "EEG was recorded at 512 Hz with a BioSemi ActiveTwo system using 32 scalp electrodes in the 10-20 layout, 2 mastoid references, 4 EOG channels, 2 ECG channels and a digital Status trigger channel. Participants passively viewed 150 IAPS images. Stimulus onset triggers were extracted from the Status channel into BIDS events files.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",

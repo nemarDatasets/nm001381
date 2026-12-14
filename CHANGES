@@ -1,2 +1,6 @@
+1.0.1 2026-12-14
+  - Preserve the exact pinned DataverseNL title in Name and catalog title; retain the actual 237-label/239-recording subset prominently in README and catalog description.
+  - Address the December 13 recording-inventory denial: document the pinned 240-file source inventory, exact omitted BDF, and 239-recording/237-participant conversion subset without asserting a duplicate.
+
 1.0.0 2026-12-11
   - Initial BIDS conversion of 239 raw BioSemi ActiveTwo BDF recordings across 237 unique participants from DataverseNL 10.34894/TCRZEM (Version 1.0), including BioSemi Status trigger events and NeuralReport QC.

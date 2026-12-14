@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-11T02:29:48+00:00",
   "dataset_id": "tcrzem_bids",
-  "dataset_title": "Raw EEG of 237 Participants During Passive Viewing of Affective IAPS Images",
+  "dataset_title": "EEG data of 239 participants during passive viewing of IAPS images in clearly distinct valence categories (positive, neutral, negative) with MatLab scripts",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",
