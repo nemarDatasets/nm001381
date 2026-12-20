@@ -19,3 +19,11 @@ This BIDS `raw` dataset contains the raw BioSemi ActiveTwo electroencephalograph
 ## De-identification & Ethics
 - All 256-byte BDF headers were scrubbed (`Local Patient Identification` = `X X X X`, `Local Recording Identification` = `Startdate 01-JAN-1985 X X X`, `startdate` = `01.01.85`).
 - **Ethics approval**: All experimental procedures were approved by the Ethics Review Board of the School of Social and Behavioral Sciences of Tilburg University (EC‐2016.48).
+
+## File Layout
+
+- `dataset_description.json`: BIDS dataset metadata, authorship, `CC-BY-NC-4.0` license, ethics approval, and pinned DataverseNL `SourceDatasets` provenance.
+- `participants.tsv` and `participants.json`: Participant demographics for all 237 unique participant labels (`sub-*`).
+- `sub-<label>/eeg/`: Raw BioSemi ActiveTwo EEG recordings in BDF format (239 recordings across 237 participants at 512 Hz, 41 channels) with accompanying `*_eeg.json`, `*_channels.tsv`, and `*_events.tsv` sidecars.
+- `derivatives/neuralreport/`: Automated signal quality summary generated with `neural_report_qc`.
+- `CHANGES`: Revision history.

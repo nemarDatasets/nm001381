@@ -1,3 +1,6 @@
+1.0.2	2026-12-20
+  - Added File Layout section to README and removed abridged LICENSE file.
+
 1.0.1 2026-12-14
   - Preserve the exact pinned DataverseNL title in Name and catalog title; retain the actual 237-label/239-recording subset prominently in README and catalog description.
   - Address the December 13 recording-inventory denial: document the pinned 240-file source inventory, exact omitted BDF, and 239-recording/237-participant conversion subset without asserting a duplicate.
