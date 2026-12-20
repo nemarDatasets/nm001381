@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG data of 239 participants during passive viewing of IAPS images in clearly distinct valence categories (positive, neutral, negative) with MatLab scripts",
-  "description": "Raw BioSemi ActiveTwo EEG recordings from 237 unique participants (239 recordings) at Tilburg University during passive viewing of 150 International Affective Picture System (IAPS) images. The images span positive, neutral and negative valence categories crossed with high and low arousal. The dataset supports study of affective salience and valence in long-latency ERPs and includes trigger events and participant demographics in BIDS format.",
-  "methods_description": "EEG was recorded at 512 Hz with a BioSemi ActiveTwo system using 32 scalp electrodes, 2 mastoid references, 4 EOG channels, 2 ECG channels and a digital Status trigger channel. Participants passively viewed 150 IAPS images, and stimulus onset codes were extracted from the Status channel into events files.",
+  "description": "Raw BioSemi ActiveTwo EEG recordings from 237 unique participants (239 recordings) collected at Tilburg University during passive viewing of 150 IAPS images. The images span positive, neutral, and negative valence categories crossed with high and low arousal. The dataset supports study of affective salience and valence in long-latency event-related potentials, and includes stimulus trigger events and participant demographics.",
+  "methods_description": "EEG was recorded at 512 Hz with a BioSemi ActiveTwo system using 32 scalp electrodes, 2 mastoid references, 4 EOG channels, 2 ECG channels and a digital Status trigger channel. Participants passively viewed 150 IAPS images; stimulus codes were extracted from the Status channel into BIDS events files.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -54,16 +54,22 @@
       "term": "EEG"
     },
     {
-      "term": "International Affective Picture System"
+      "term": "event-related potentials"
     },
     {
-      "term": "emotional valence"
+      "term": "Emotions",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
+    },
+    {
+      "term": "IAPS"
+    },
+    {
+      "term": "valence"
     },
     {
       "term": "arousal"
-    },
-    {
-      "term": "event-related potentials"
     },
     {
       "term": "passive viewing"
@@ -107,5 +113,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "2c9de3f7e9f1f460efa4710248809e5253db1a17c071dfb7fa17d20e724a5da5"
+  "source_hash": "44e111cb7510f518367e0d0a1cf3a7e4cadf71909ed2a700ca3d115dd0708161"
 }
