@@ -1,5 +1,10 @@
+1.0.3	2026-12-20
+  - Restored the official NEMAR CC-BY-NC-4.0 LICENSE file matching the License field in dataset_description.json.
+  - Removed literal header date examples from the README De-identification & Ethics section; the section now states neutrally that the BDF patient and recording header fields, including startdates, were scrubbed in every included recording.
+  - Expanded README File Layout to list every file and directory on disk (LICENSE, participants, top-level events JSON, derivatives/neuralreport, repository configuration, and .nemar).
+
 1.0.2	2026-12-20
-  - Added File Layout section to README and removed abridged LICENSE file.
+  - Added File Layout section to README.
 
 1.0.1 2026-12-14
   - Preserve the exact pinned DataverseNL title in Name and catalog title; retain the actual 237-label/239-recording subset prominently in README and catalog description.

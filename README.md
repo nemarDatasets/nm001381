@@ -17,13 +17,19 @@ This BIDS `raw` dataset contains the raw BioSemi ActiveTwo electroencephalograph
 - **Omitted from this BIDS tree**: Preprocessed BrainVision Analyzer exports, MATLAB analysis scripts (`Analysis/*.m`, `*.mat`), OpenSesame experiment packages (`Experiment/*.osexp`), stimulus spreadsheets/PDFs (`*.xlsx`, `Data report.pdf`, article PDF), all of which remain accessible at the pinned DataverseNL Version 1.0 release (https://dataverse.nl/dataset.xhtml?persistentId=doi:10.34894/TCRZEM&version=1.0).
 
 ## De-identification & Ethics
-- All 256-byte BDF headers were scrubbed (`Local Patient Identification` = `X X X X`, `Local Recording Identification` = `Startdate 01-JAN-1985 X X X`, `startdate` = `01.01.85`).
+- The 256-byte BDF patient and recording header fields, including the recording startdate fields, were scrubbed and anonymized in every included recording.
 - **Ethics approval**: All experimental procedures were approved by the Ethics Review Board of the School of Social and Behavioral Sciences of Tilburg University (EC‐2016.48).
 
 ## File Layout
 
+- `LICENSE`: Official NEMAR text for the `CC-BY-NC-4.0` license declared in `dataset_description.json`.
 - `dataset_description.json`: BIDS dataset metadata, authorship, `CC-BY-NC-4.0` license, ethics approval, and pinned DataverseNL `SourceDatasets` provenance.
-- `participants.tsv` and `participants.json`: Participant demographics for all 237 unique participant labels (`sub-*`).
-- `sub-<label>/eeg/`: Raw BioSemi ActiveTwo EEG recordings in BDF format (239 recordings across 237 participants at 512 Hz, 41 channels) with accompanying `*_eeg.json`, `*_channels.tsv`, and `*_events.tsv` sidecars.
-- `derivatives/neuralreport/`: Automated signal quality summary generated with `neural_report_qc`.
+- `README.md`: This file.
 - `CHANGES`: Revision history.
+- `participants.tsv` and `participants.json`: Participant demographics for all 237 unique participant labels (`sub-*`).
+- `task-passiveviewing_events.json`: Top-level JSON sidecar for the passive-viewing events.
+- `sub-<label>/eeg/`: 237 participant directories containing 239 raw BioSemi ActiveTwo EEG recordings in BDF format (512 Hz, 41 channels), with accompanying `*_eeg.json`, `*_channels.tsv`, and `*_events.tsv` sidecars.
+- `derivatives/neuralreport/`: Automated signal quality summary generated with `neural_report_qc` (`README.md`, `dataset_description.json`, `report.html`, `summary.json`).
+- `.bidsignore`, `.gitattributes`, `.gitignore`: Repository and BIDS validator configuration.
+- `.github/workflows/`: Repository validation and version-check workflows.
+- `.nemar/`: NEMAR platform metadata (git-ignored).
