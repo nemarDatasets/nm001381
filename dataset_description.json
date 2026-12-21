@@ -26,5 +26,6 @@
     "All experimental procedures were approved by the Ethics Review Board of the School of Social and Behavioral Sciences of Tilburg University (EC‐2016.48)."
   ],
   "HowToAcknowledge": "Please cite Revers, H., Stekelenburg, J. J., Vroomen, J., Van Deun, K., & Bastiaansen, M. (2025). Dissociating Affective Salience and Valence in (Very) Long-Latency ERPs to IAPS Images. Psychophysiology (https://doi.org/10.1111/psyp.70030) and the DataverseNL dataset release (https://doi.org/10.34894/TCRZEM, Version 1.0).",
-  "Version": "1.0.3"
+  "Version": "1.0.3",
+  "DatasetDOI": "10.82901/nemar.nm001381"
 }
