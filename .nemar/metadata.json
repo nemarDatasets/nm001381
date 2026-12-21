@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG data of 239 participants during passive viewing of IAPS images in clearly distinct valence categories (positive, neutral, negative) with MatLab scripts",
-  "description": "Raw BioSemi ActiveTwo EEG recordings collected at Tilburg University from 237 unique participants (239 recordings) during passive viewing of 150 International Affective Picture System (IAPS) images. Images span positive, neutral, and negative valence categories crossed with high and low arousal. The dataset supports investigation of affective salience and valence in long-latency event-related potentials and includes event triggers and participant demographics.",
-  "methods_description": "EEG was recorded at 512 Hz with a BioSemi ActiveTwo system using 41 channels: 32 scalp electrodes, 2 mastoid references, 4 EOG, 2 ECG and a digital Status trigger channel. Participants passively viewed 150 IAPS images, and stimulus codes were extracted from the Status channel into events files.",
+  "description": "Raw BioSemi ActiveTwo EEG recordings from 239 recordings across 237 participants at Tilburg University during passive viewing of 150 IAPS images. Images spanned positive, neutral, and negative valence categories crossed with high and low arousal. The dataset includes trigger events, participant demographics, and a quality-control summary, and supports research on affective salience and valence in long-latency ERPs.",
+  "methods_description": "EEG was recorded at 512 Hz with a BioSemi ActiveTwo system using 41 channels: 32 scalp electrodes, 2 mastoid references, 4 EOG, 2 ECG, and a digital Status trigger channel. Participants passively viewed IAPS images, and stimulus codes were extracted from the Status channel into events files.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -110,5 +110,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "bf7b3209ee92bbbf2d72f6216ca31d90e277d664219a690cb57e4406ef384d1f"
+  "source_hash": "bfe559e2976bbf221fe9e897b94998854d7e9d60793b476e18f8313fdb9c0f96"
 }
