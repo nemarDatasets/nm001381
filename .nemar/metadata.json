@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG data of 239 participants during passive viewing of IAPS images in clearly distinct valence categories (positive, neutral, negative) with MatLab scripts",
-  "description": "Raw BioSemi ActiveTwo EEG recordings from 239 recordings across 237 participants at Tilburg University during passive viewing of 150 IAPS images. Images spanned positive, neutral, and negative valence categories crossed with high and low arousal. The dataset includes trigger events, participant demographics, and a quality-control summary, and supports research on affective salience and valence in long-latency ERPs.",
-  "methods_description": "EEG was recorded at 512 Hz with a BioSemi ActiveTwo system using 41 channels: 32 scalp electrodes, 2 mastoid references, 4 EOG, 2 ECG, and a digital Status trigger channel. Participants passively viewed IAPS images, and stimulus codes were extracted from the Status channel into events files.",
+  "description": "Raw BioSemi ActiveTwo EEG recordings from 237 participants (239 recordings) who passively viewed 150 International Affective Picture System images spanning positive, neutral, and negative valence crossed with high and low arousal. Data were collected at Tilburg University to study affective salience and valence in long-latency event-related potentials. The BIDS conversion includes trigger events, participant demographics, and an automated quality-control report.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 512 Hz with 41 channels: 32 scalp electrodes, 2 mastoid references, 4 EOG, 2 ECG, and a digital Status trigger channel. Participants passively viewed IAPS images, and stimulus codes were extracted from the Status channel into events files.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -54,22 +54,22 @@
       "term": "EEG"
     },
     {
-      "term": "event-related potentials"
-    },
-    {
       "term": "IAPS"
     },
     {
-      "term": "emotional valence"
+      "term": "emotion"
+    },
+    {
+      "term": "valence"
     },
     {
       "term": "arousal"
     },
     {
-      "term": "passive viewing"
+      "term": "event-related potentials"
     },
     {
-      "term": "affective salience"
+      "term": "passive viewing"
     }
   ],
   "related_identifiers": [
@@ -110,5 +110,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "bfe559e2976bbf221fe9e897b94998854d7e9d60793b476e18f8313fdb9c0f96"
+  "source_hash": "2c3316b2ce6921ef9917dd8f64b8ca6f9bc9d95a8debc151fb2c67178de3bae8"
 }
