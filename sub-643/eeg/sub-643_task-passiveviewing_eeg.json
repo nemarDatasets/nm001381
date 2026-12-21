@@ -12,9 +12,9 @@
   "RecordingType": "continuous",
   "RecordingDuration": 5225.0,
   "SoftwareFilters": "n/a",
-  "EEGChannelCount": 40,
-  "EOGChannelCount": 0,
-  "ECGChannelCount": 0,
+  "EEGChannelCount": 34,
+  "EOGChannelCount": 4,
+  "ECGChannelCount": 2,
   "MISCChannelCount": 0,
   "TriggerChannelCount": 1
 }

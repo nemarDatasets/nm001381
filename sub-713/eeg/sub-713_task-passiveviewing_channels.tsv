@@ -31,12 +31,12 @@ name	type	units	sampling_frequency	description	status
 1-Fp2	EEG	uV	512	Scalp EEG channel (1-Fp2, BioSemi 32-channel 10-20 cap)	good
 1-Fz	EEG	uV	512	Scalp EEG channel (1-Fz, BioSemi 32-channel 10-20 cap)	good
 1-Cz	EEG	uV	512	Scalp EEG channel (1-Cz, BioSemi 32-channel 10-20 cap)	good
-1-M1	EEG	uV	512	Scalp EEG channel (1-M1, BioSemi 32-channel 10-20 cap)	good
-1-M2	EEG	uV	512	Scalp EEG channel (1-M2, BioSemi 32-channel 10-20 cap)	good
-1-EOGu	EEG	uV	512	Scalp EEG channel (1-EOGu, BioSemi 32-channel 10-20 cap)	good
-1-EOGd	EEG	uV	512	Scalp EEG channel (1-EOGd, BioSemi 32-channel 10-20 cap)	good
-1-EOGl	EEG	uV	512	Scalp EEG channel (1-EOGl, BioSemi 32-channel 10-20 cap)	good
-1-EOGr	EEG	uV	512	Scalp EEG channel (1-EOGr, BioSemi 32-channel 10-20 cap)	good
-1-ECGa	EEG	uV	512	Scalp EEG channel (1-ECGa, BioSemi 32-channel 10-20 cap)	good
-1-ECGb	EEG	uV	512	Scalp EEG channel (1-ECGb, BioSemi 32-channel 10-20 cap)	good
+1-M1	EEG	uV	512	Mastoid reference electrode (1-M1)	good
+1-M2	EEG	uV	512	Mastoid reference electrode (1-M2)	good
+1-EOGu	EOG	uV	512	Electrooculogram channel (1-EOGu)	good
+1-EOGd	EOG	uV	512	Electrooculogram channel (1-EOGd)	good
+1-EOGl	EOG	uV	512	Electrooculogram channel (1-EOGl)	good
+1-EOGr	EOG	uV	512	Electrooculogram channel (1-EOGr)	good
+1-ECGa	ECG	uV	512	Electrocardiogram channel (1-ECGa)	good
+1-ECGb	ECG	uV	512	Electrocardiogram channel (1-ECGb)	good
 Status	TRIG	n/a	512	BioSemi ActiveTwo digital trigger / status channel	good
