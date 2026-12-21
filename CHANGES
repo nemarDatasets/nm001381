@@ -2,6 +2,7 @@
   - Restored the official NEMAR CC-BY-NC-4.0 LICENSE file matching the License field in dataset_description.json.
   - Removed literal header date examples from the README De-identification & Ethics section; the section now states neutrally that the BDF patient and recording header fields, including startdates, were scrubbed in every included recording.
   - Expanded README File Layout to list every file and directory on disk (LICENSE, participants, top-level events JSON, derivatives/neuralreport, repository configuration, and .nemar).
+  - 2026-12-21: Typed EOGu/EOGd/EOGl/EOGr as EOG and ECGa/ECGb as ECG (with channel counts) in the 41 recordings whose channel names carry a "1-" prefix; README documents the prefix and the companion article's 228/224 sample.
 
 1.0.2	2026-12-20
   - Added File Layout section to README.
